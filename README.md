@@ -58,7 +58,7 @@ Prices, quantities and service lives are plain CSV files (separator `;`). Edit t
 ## Citation
 If you use this tool or its data, please cite the software:
 
-> Vandenbogaerde, L. (2026). *B•CLIC: life cycle cost of building automation in office buildings* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+> Vandenbogaerde, L. (2026). *B•CLIC: life cycle cost of building automation in office buildings* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25558622
 
 The B•CLIC project and the first version of the tool are described in:
 
