@@ -60,5 +60,4 @@ If you use this tool or its data, please cite:
 
 > Vandenbogaerde, L. (2027). *Context-dependent energy savings of building automation and control systems in office buildings and their implications for design-stage estimation and operation* [PhD thesis]. University of Antwerp.
 
-## License
-[To be added]
+
