@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this tool or its data, please cite it as below."
+type: software
+title: "B•CLIC: life cycle cost of building automation in office buildings"
+abstract: >-
+  Desktop tool that estimates the investment, energy cost saving, net present
+  value and discounted payback time of upgrading the building automation and
+  control system (BACS) of an office building. The energy demand comes from
+  72,576 EnergyPlus simulations of 7 office typologies in 3 climates.
+  Component prices and service lives are estimates.
+authors:
+  - family-names: Vandenbogaerde
+    given-names: Lukas
+    affiliation: "University of Antwerp, Energy and Materials in Infrastructure and Buildings (EMIB)"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+version: 1.0.0
+date-released: 2026-12-23
+repository-code: "https://github.com/LukasVandenb/BCLIC-tool"
+keywords:
+  - building automation and control systems
+  - BACS
+  - life cycle cost
+  - office buildings
+  - EnergyPlus
+references:
+  - type: conference-paper
+    title: "Development of a preliminary life cycle cost assessment tool for Building Automation and Control Systems in office buildings: The B•CLIC project"
+    authors:
+      - family-names: Meysman
+        given-names: J.
+      - family-names: Vandenbogaerde
+        given-names: L.
+      - family-names: van Roosmale
+        given-names: S.
+      - family-names: Verbeke
+        given-names: S.
+      - family-names: Audenaert
+        given-names: A.
+    collection-title: "Proceedings of the 6th International Conference on Building Energy and Environment (COBEE 2025)"
+    conference:
+      name: "COBEE 2025"
+      city: Eindhoven
+      country: NL
+    year: 2025
+    start: 1
+    end: 8
+    url: "https://hdl.handle.net/10067/2154050151162165141"
