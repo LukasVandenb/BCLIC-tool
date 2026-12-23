@@ -1,0 +1,74 @@
+﻿function;class;component;driver;per_driver;note
+Temperature;D;THERMOSTAT;floor;1;
+Temperature;C;THERMOSTAT;hvac_zones;1;
+Temperature;C;ZONE VALVE WITH ACTUATOR;hvac_zones;2;Four-pipe fan coil: one heating and one cooling valve per zone
+Temperature;C;FAN COIL CONTROLLER;hvac_zones;1;Drives the fan and both valves
+Temperature;C;3G CABLING;cable_3g_temperature_m;1;Thermostat per zone needs the same cable as Temp-B
+Temperature;C;COMMISSIONING;building;1;One day per automated function: four functions give the 4 days per project of I1 (Chapter 5)
+Temperature;B;THERMOSTAT;hvac_zones;1;Added: missing in the B-CLIC file
+Temperature;B;SENSOR OCCUPANCY;hvac_zones;1;
+Temperature;B;3G CABLING;cable_3g_temperature_m;1;
+Temperature;B;ZONE VALVE WITH ACTUATOR;hvac_zones;2;Four-pipe fan coil: one heating and one cooling valve per zone
+Temperature;B;FAN COIL CONTROLLER;hvac_zones;1;Drives the fan and both valves
+Temperature;B;COMMISSIONING;building;1;One day per automated function: four functions give the 4 days per project of I1 (Chapter 5)
+Temperature;A;THERMOSTAT;hvac_zones;1;New class: Temp-B plus outdoor temperature sensor
+Temperature;A;SENSOR OCCUPANCY;hvac_zones;1;
+Temperature;A;SENSOR TEMPERATURE;building;1;Outdoor temperature for the adaptive setpoint
+Temperature;A;3G CABLING;cable_3g_temperature_m;1;
+Temperature;A;ZONE VALVE WITH ACTUATOR;hvac_zones;2;Four-pipe fan coil: one heating and one cooling valve per zone
+Temperature;A;FAN COIL CONTROLLER;hvac_zones;1;Drives the fan and both valves
+Temperature;A;COMMISSIONING;building;1;One day per automated function: four functions give the 4 days per project of I1 (Chapter 5)
+Ventilation;D;CONTROL VALVE;floor;1;
+Ventilation;D;CAV;hvac_zones;1;
+Ventilation;C;CONTROL VALVE;floor;1;
+Ventilation;C;VAV;hvac_zones;1;
+Ventilation;C;COMMISSIONING;building;1;One day per automated function: four functions give the 4 days per project of I1 (Chapter 5)
+Ventilation;B;CONTROL VALVE;floor;1;New class: Ve-C plus occupancy sensor
+Ventilation;B;VAV;hvac_zones;1;
+Ventilation;B;SENSOR OCCUPANCY;hvac_zones;1;
+Ventilation;B;VARIABLE SPEED DRIVE;floor;2;Supply and extract fan, one air handling unit per floor (assumption)
+Ventilation;B;DUCT PRESSURE SENSOR;floor;2;Supply and extract duct
+Ventilation;B;COMMISSIONING;building;1;One day per automated function: four functions give the 4 days per project of I1 (Chapter 5)
+Ventilation;A;CONTROL VALVE;floor;1;
+Ventilation;A;VAV;hvac_zones;1;
+Ventilation;A;SENSOR CO2;hvac_zones;1;
+Ventilation;A;VARIABLE SPEED DRIVE;floor;2;Supply and extract fan, one air handling unit per floor (assumption)
+Ventilation;A;DUCT PRESSURE SENSOR;floor;2;Supply and extract duct
+Ventilation;A;COMMISSIONING;building;1;One day per automated function: four functions give the 4 days per project of I1 (Chapter 5)
+Shading;C;EXTERNAL SCREEN;screen_area;1;Sh-D has no shading in the simulations, so the shade itself is part of the investment
+Shading;C;AC MOTOR;screens;1;One per screen, at least one screen per window, at most 15 m2 per screen (assumption)
+Shading;C;SENSOR IRRADIANCE;irradiance_sensors_ShC;1;
+Shading;C;SENSOR RAIN;building;1;
+Shading;C;SENSOR WIND;building;1;
+Shading;C;WEATHER STATION;building;1;
+Shading;C;4G CABLING;cable_4g_shading_m;1;
+Shading;C;SCREEN ACTUATOR 8-FOLD;screen_actuators;1;One per 8 screens, per floor
+Shading;C;COMMISSIONING;building;1;One day per automated function: four functions give the 4 days per project of I1 (Chapter 5)
+Shading;A;EXTERNAL SCREEN;screen_area;1;Sh-D has no shading in the simulations, so the shade itself is part of the investment
+Shading;A;AC MOTOR;screens;1;One per screen, at least one screen per window, at most 15 m2 per screen (assumption)
+Shading;A;SENSOR IRRADIANCE;floor;3;
+Shading;A;CENTRAL BMS;building;1;
+Shading;A;SENSOR RAIN;building;1;
+Shading;A;SENSOR WIND;building;1;
+Shading;A;4G CABLING;cable_4g_shading_m;1;
+Shading;A;SCREEN ACTUATOR 8-FOLD;screen_actuators;1;One per 8 screens, per floor
+Shading;A;COMMISSIONING;building;1;One day per automated function: four functions give the 4 days per project of I1 (Chapter 5)
+Lighting;D;MANUAL SWITCH;lighting_zones;1;
+Lighting;D;TL FIXTURE;luminaires;1;
+Lighting;D;3G CABLING;cable_3g_lighting_m;1;
+Lighting;B;BUS POWER SUPPLY;floor;1;
+Lighting;B;SENSOR OCCUPANCY;lighting_zones;1;Added: missing in the B-CLIC file, Li-B needs occupancy detection
+Lighting;B;SENSOR ILLUMINANCE;lighting_zones;1;
+Lighting;B;TL FIXTURE;luminaires;1;
+Lighting;B;DALI SWITCH;lighting_zones;1;
+Lighting;B;DALI ROUTER;dali_routers;1;One per 64 addresses (luminaires + 3 devices per zone), reproduces the B-CLIC numbers
+Lighting;B;5G CABLING;cable_5g_lighting_m;1;
+Lighting;B;COMMISSIONING;building;1;One day per automated function: four functions give the 4 days per project of I1 (Chapter 5)
+Lighting;A;BUS POWER SUPPLY;floor;1;
+Lighting;A;SENSOR OCCUPANCY;lighting_zones;1;
+Lighting;A;SENSOR ILLUMINANCE;lighting_zones;1;
+Lighting;A;DIMMABLE FIXTURE;luminaires;1;
+Lighting;A;DALI SWITCH;lighting_zones;1;
+Lighting;A;DALI ROUTER;dali_routers;1;One per 64 addresses
+Lighting;A;5G CABLING;cable_5g_lighting_m;1;
+Lighting;A;COMMISSIONING;building;1;One day per automated function: four functions give the 4 days per project of I1 (Chapter 5)

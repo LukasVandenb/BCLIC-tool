@@ -1,0 +1,31 @@
+﻿component;unit;unit_cost_eur;life_mean_y;life_std_y;price_status;price_source;life_status;life_source;note
+SENSOR OCCUPANCY;piece;100;15;4.71;B-CLIC;B-CLIC cost file (2024);B-CLIC;Components.xml;
+SENSOR ILLUMINANCE;piece;50;15;4.71;B-CLIC;B-CLIC cost file (2024);B-CLIC;Components.xml;
+SENSOR IRRADIANCE;piece;100;15;4.71;B-CLIC;B-CLIC cost file (2024);B-CLIC;Components.xml;
+SENSOR RAIN;piece;50;15;4.71;B-CLIC;B-CLIC cost file (2024);B-CLIC;Components.xml;
+SENSOR WIND;piece;100;15;4.71;B-CLIC;B-CLIC cost file (2024);B-CLIC;Components.xml;
+SENSOR TEMPERATURE;piece;10;15;4.71;B-CLIC;Components.xml;B-CLIC;Components.xml;
+SENSOR CO2;piece;100;15;4.71;B-CLIC;B-CLIC cost file (2024);assumption;As the other sensors. The University of Illinois table gives only 5 years for humidity and CO2 sensors;
+DALI ROUTER;piece;200;8.25;4.66;B-CLIC;B-CLIC cost file (2024);B-CLIC;Components.xml;
+WEATHER STATION;piece;500;8.25;4.66;B-CLIC;B-CLIC cost file (2024);B-CLIC;Components.xml;
+DALI SWITCH;piece;75;10;3;B-CLIC;B-CLIC cost file (2024);B-CLIC;Components.xml;
+MANUAL SWITCH;piece;20;10;3;B-CLIC;B-CLIC cost file (2024);B-CLIC;Components.xml;
+CONTROL VALVE;piece;100;10;3;B-CLIC;B-CLIC cost file (2024);B-CLIC;Components.xml;B-CLIC cost file used 400 for constant ventilation and 100 elsewhere, 100 everywhere here
+VAV;piece;400;10;3;B-CLIC;B-CLIC cost file (2024);B-CLIC;Components.xml;
+CAV;piece;300;10;3;B-CLIC;B-CLIC cost file (2024);B-CLIC;Components.xml;
+AC MOTOR;piece;200;10;3;B-CLIC;B-CLIC cost file (2024);B-CLIC;Components.xml;
+DIMMABLE FIXTURE;piece;50;56.3;33.72;B-CLIC;B-CLIC cost file (2024);B-CLIC;Components.xml;
+TL FIXTURE;piece;40;56.3;33.72;B-CLIC;B-CLIC cost file (2024);B-CLIC;Components.xml;
+THERMOSTAT;piece;50;10;3;B-CLIC;B-CLIC cost file (2024);B-CLIC;Components.xml;
+BUS POWER SUPPLY;piece;500;20;6;B-CLIC;B-CLIC cost file (2024);assumption;As electronic controls (20 y) in: University of Illinois, Preventive Maintenance Guidebook (average useful life), spread 30% as B-CLIC motors and valves https://icap.sustainability.illinois.edu/files/projectupdate/2289/Project%20Lifespan%20Estimates.pdf;
+CENTRAL BMS;piece;10000;20;6;B-CLIC;B-CLIC cost file (2024);source;Computer-based controls 20 y, nominal life expectancy table, Menlo Park Fire District, spread 30% assumed https://www.menlofire.gov/media/PDF/fca/Appendices/Appendix%204%20-%20Nominal%20Life%20Expectancy.pdf;
+3G CABLING;m;1.02;;;B-CLIC;B-CLIC cost file (2024);none;Not replaced within the study period;
+4G CABLING;m;1.67;;;B-CLIC;B-CLIC cost file (2024);none;Not replaced within the study period;
+5G CABLING;m;1.92;;;B-CLIC;B-CLIC cost file (2024);none;Not replaced within the study period;
+ZONE VALVE WITH ACTUATOR;piece;151.4;18;5.4;source;Belimo C215Q-J/CQ24A-SZ-T, DN15, list price https://www.belimo.com/nl/shop/nl_NL/Regelafsluiters/Zonekleppen/C215Q-J-CQ24A-SZ-T/p?code=C215Q-J/CQ24A-SZ-T;source;Motorized electric actuators 18 y: University of Illinois, Preventive Maintenance Guidebook (average useful life), spread 30% as B-CLIC motors and valves https://icap.sustainability.illinois.edu/files/projectupdate/2289/Project%20Lifespan%20Estimates.pdf;List price, contractors get a discount
+FAN COIL CONTROLLER;piece;195.05;20;6;source;Theben FCA 2 KNX, web price excl. VAT https://www.knxwarehouse.com/en/theben-4920210.html;source;Electronic controls 20 y: University of Illinois, Preventive Maintenance Guidebook (average useful life), spread 30% as B-CLIC motors and valves https://icap.sustainability.illinois.edu/files/projectupdate/2289/Project%20Lifespan%20Estimates.pdf;
+VARIABLE SPEED DRIVE;piece;1411;15;4.5;source;Danfoss FC102 4 kW IP20, web price excl. VAT https://shop.electroproject.nl/p/fc-102p4k0t4e20h1xgxxxxsxxxxaxbxcxxxxdx-4kw-frequentieregelaar-met-c1-filter/;assumption;No source found, 15 y with 30% spread assumed;One size (4 kW) for every typology: too large for typologies 1 and 6
+DUCT PRESSURE SENSOR;piece;208;15;4.71;source;Belimo 22ADP-184, list price https://www.belimo.com/nl/shop/nl_NL/p?code=22ADP-184;assumption;As the other sensors;
+EXTERNAL SCREEN;m2;260;20;6;source;Midpoint of EUR 170-350 per m2 without motor, Belgian consumer prices 2026 https://www.bollaert-a.be/zonwering/prijs/ and https://www.bollaert-a.be/zonwering/buiten/;assumption;No source found, 20 y with 30% spread assumed;Consumer price, VAT status not stated. Ask for an office facade quote
+SCREEN ACTUATOR 8-FOLD;piece;270.4;20;6;source;MDT JAL-0810.02, web price excl. VAT https://www.knxwarehouse.com/nl/jal-081002.html;source;Electronic controls 20 y: University of Illinois, Preventive Maintenance Guidebook (average useful life), spread 30% as B-CLIC motors and valves https://icap.sustainability.illinois.edu/files/projectupdate/2289/Project%20Lifespan%20Estimates.pdf;
+COMMISSIONING;day;756;;;source;8 h x EUR 94.50 per hour excl. VAT, rate for automation of one Belgian contractor https://decat.be/tarieven/;none;One-off cost;Days: one per automated function, based on the 4 days of I1. Too low for large buildings
