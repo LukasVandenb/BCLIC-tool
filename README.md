@@ -56,8 +56,12 @@ Prices, quantities and service lives are plain CSV files (separator `;`). Edit t
 - Service lives without a source: variable speed drive (15 years) and external screen (20 years). The CO2 sensor is assumed to last 15 years, like the other sensors.
 
 ## Citation
-If you use this tool or its data, please cite:
+If you use this tool or its data, please cite the software:
 
-> Vandenbogaerde, L. (2027). *Context-dependent energy savings of building automation and control systems in office buildings and their implications for design-stage estimation and operation* [PhD thesis]. University of Antwerp.
+> Vandenbogaerde, L. (2026). *B•CLIC: life cycle cost of building automation in office buildings* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+
+The B•CLIC project and the first version of the tool are described in:
+
+> Meysman, J., Vandenbogaerde, L., van Roosmale, S., Verbeke, S., & Audenaert, A. (2025). Development of a preliminary life cycle cost assessment tool for Building Automation and Control Systems in office buildings: The B•CLIC project. In *Proceedings of the 6th International Conference on Building Energy and Environment (COBEE 2025)*, Eindhoven, the Netherlands (pp. 1–8). https://hdl.handle.net/10067/2154050151162165141
 
 
